@@ -163,3 +163,17 @@ For electronic component sourcing and PCBA manufacturing support, visit:
 ---
 
 *This list is provided for independent industry reference. All company names and trademarks belong to their respective owners. No commercial affiliation or endorsement is implied.*
+
+## PCB Assembly Technical Resources
+
+Useful resources for understanding PCB assembly processes, inspection methods, and manufacturing quality control.
+
+- [SMT Assembly Process](https://www.ipc.org/)
+- [DIP Assembly and Through-Hole Technology](https://www.ipc.org/)
+- [Automated Optical Inspection (AOI)](https://www.ipc.org/)
+- [X-Ray Inspection for PCB Assemblies](https://www.ipc.org/)
+- [PCB Assembly Quality Control](https://www.ipc.org/)
+- [PCBA Testing and Reliability](https://www.ipc.org/)
+- [IPC Standards for Electronics Manufacturing](https://www.ipc.org/)
+
+For PCB assembly and manufacturing support, visit [GICS Chip](https://gicschip.com).
