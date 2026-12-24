@@ -218,7 +218,7 @@ Useful resources for electronic component procurement, supplier verification, so
 
 Resources for managing bills of materials, checking component lifecycle status, and monitoring product changes.
 
-- [DigiKey – BOM Manager and myLists](https://www.digikey.com/en/resources/bom-manager)
+- [DigiKey – myLists BOM Management](https://www.digikey.com/en/help-support/place-an-order/build-a-bom)
 - [Texas Instruments – Product Lifecycle Information](https://www.ti.com/en-us/quality-reliability/quality/product-life-cycle)
 - [Texas Instruments – Product Change Notifications (PCN)](https://www.ti.com/en-us/quality-reliability/quality/product-change-notification)
 - [NXP – Product Lifecycle Status](https://www.nxp.com/support/sample-and-buy/product-lifecycle:PRDLIFCYC)
