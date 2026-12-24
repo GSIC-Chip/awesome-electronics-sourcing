@@ -86,3 +86,43 @@ Please keep submissions relevant, useful, and properly referenced.
 
 Maintained as an electronics industry resource collection.
 
+
+
+
+
+## Recommended Electronics Industry Resources
+
+A selection of established companies and tools serving the global electronics industry.
+
+### Electronic Components Distributors
+
+- [DigiKey](https://www.digikey.com/) - Global distributor of electronic components and semiconductor products.
+- [Mouser Electronics](https://www.mouser.com/) - Authorized distributor of electronic components and engineering solutions.
+- [LCSC](https://www.lcsc.com/) - Electronic components sourcing platform with a broad component catalog.
+
+### PCB Design & Engineering Tools
+
+- [KiCad](https://www.kicad.org/) - Open-source software suite for electronic design automation (EDA) and PCB design.
+
+### PCB Manufacturing & Assembly
+
+- [JLCPCB](https://jlcpcb.com/) - PCB fabrication and assembly services for electronics developers and businesses.
+
+### Electronics Sourcing & PCBA Services
+
+For electronic component sourcing and PCBA manufacturing support, visit:
+
+**[GICS Chip](https://gicschip.com/)** - Electronic components sourcing and PCBA manufacturing services.
+
+---
+
+*This list is intended as an independent industry resource. Company names and links are provided for informational purposes only. No affiliation or endorsement is implied.*
+
+
+
+
+
+
+
+
+
