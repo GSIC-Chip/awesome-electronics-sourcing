@@ -4,9 +4,11 @@
 [![GitHub forks](https://img.shields.io/github/forks/GSIC-Chip/awesome-electronics-sourcing?style=flat-square&logo=github)](https://github.com/GSIC-Chip/awesome-electronics-sourcing/forks)
 [![Last Commit](https://img.shields.io/github/last-commit/GSIC-Chip/awesome-electronics-sourcing?style=flat-square)](https://github.com/GSIC-Chip/awesome-electronics-sourcing/commits/main)
 
-A curated collection of resources, tools, and technical references for electronic components sourcing, PCB assembly (PCBA), and electronics manufacturing.
+A curated collection of resources, tools, technical guides, and industry references for **electronic components sourcing, PCB design, PCB assembly (PCBA), and electronics manufacturing**.
 
-This repository is intended for hardware engineers, electronics startups, procurement professionals, and product developers seeking practical resources across the electronics manufacturing supply chain.
+This repository brings together practical resources covering the electronics supply chain, including component procurement, BOM management, supplier verification, semiconductor lifecycle management, counterfeit component prevention, PCB assembly processes, and supply chain risk management.
+
+Designed for hardware engineers, electronics startups, procurement professionals, sourcing specialists, and product developers, this collection helps users find reliable technical information and industry resources throughout the electronics manufacturing process.
 
 ## Table of Contents
 
