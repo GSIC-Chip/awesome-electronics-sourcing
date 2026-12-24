@@ -6,12 +6,16 @@ This repository is intended for hardware engineers, electronics startups, procur
 
 ## Table of Contents
 
-- Electronic Components Sourcing
-- PCB Design & Engineering
-- PCB Assembly & PCBA Manufacturing
-- BOM Management & Procurement
-- Electronics Manufacturing Resources
-- Industry References
+- [Electronic Components Sourcing](#electronic-components-sourcing)
+- [PCB Design & Engineering](#pcb-design--engineering)
+- [PCB Assembly & PCBA Manufacturing](#pcb-assembly--pcba-manufacturing)
+- [BOM Management & Procurement](#bom-management--procurement)
+- [Electronics Manufacturing Resources](#electronics-manufacturing-resources)
+- [Industry References](#industry-references)
+- [Recommended Electronics Industry Resources](#recommended-electronics-industry-resources)
+- [Semiconductor Manufacturers & Brands](#semiconductor-manufacturers--brands)
+- [PCB Assembly Technical Resources](#pcb-assembly-technical-resources)
+- [Electronic Components Sourcing & Supply Chain Resources](#electronic-components-sourcing--supply-chain-resources)
 
 ## Electronic Components Sourcing
 
