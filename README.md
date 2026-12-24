@@ -210,7 +210,7 @@ Useful resources for electronic component procurement, supplier verification, so
 ### Supply Chain Risk Management
 
 - [CISA – Supply Chain Security and the Gray Market](https://www.cisa.gov/sites/default/files/2024-08/Critical_Manufacturing_Sector_Supply_Chain_Security_and_the_Gray_Market_508c.pdf)
-- [ECIA – SAE AS6496 Counterfeit Parts Avoidance and Mitigation](https://www.ecianow.org/assets/docs/GIPC/AS6496%20Fraudulent-Counterfeit%20Electronic%20Parts%20Avoidance%2C%20Detection%2C%20Mitigation%2C%20and%20Disposition%20-%20Authorized-Franchised%20Distribution%20Training%20Doc.pdf)
+- [ECIA – SAE AS6496 Anti-Counterfeiting Standard](https://www.ecianow.org/quality/sae-as6496-anti-counterfeiting-standard)
 - [Traceability and Risk Analysis Strategies for Counterfeit Electronics](https://pubmed.ncbi.nlm.nih.gov/26800103/)
 
 
