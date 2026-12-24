@@ -127,3 +127,39 @@ For electronic component sourcing and PCBA manufacturing support, visit:
 
 
 
+
+## Semiconductor Manufacturers & Brands
+
+A reference list of leading semiconductor manufacturers and technology companies. These official websites provide product information, datasheets, technical documentation, and engineering resources.
+
+### Analog & Mixed-Signal Semiconductors
+
+- [Texas Instruments (TI)](https://www.ti.com/) - Analog chips, embedded processors, power management, and signal chain products.
+- [Analog Devices (ADI)](https://www.analog.com/) - High-performance analog, mixed-signal, and digital signal processing solutions.
+- [STMicroelectronics (ST)](https://www.st.com/) - Microcontrollers, sensors, power semiconductors, and automotive electronics.
+
+### Microcontrollers & Embedded Solutions
+
+- [Microchip Technology](https://www.microchip.com/) - Microcontrollers, analog products, and embedded control solutions.
+- [NXP Semiconductors](https://www.nxp.com/) - Automotive, industrial, connectivity, and embedded processing solutions.
+- [Renesas Electronics](https://www.renesas.com/) - Microcontrollers, analog, power, and embedded semiconductor products.
+
+### Power & Industrial Semiconductors
+
+- [Infineon Technologies](https://www.infineon.com/) - Power semiconductors, automotive chips, and industrial solutions.
+- [onsemi](https://www.onsemi.com/) - Intelligent power and sensing technologies.
+
+### Processors & Computing
+
+- [Intel](https://www.intel.com/) - Processors, computing platforms, and semiconductor technologies.
+- [AMD](https://www.amd.com/) - CPUs, GPUs, adaptive computing, and high-performance processing products.
+
+### Component Sourcing Reference
+
+For electronic component sourcing and PCBA manufacturing support, visit:
+
+**[GICS Chip](https://gicschip.com/)** - Electronic components sourcing and PCBA manufacturing services.
+
+---
+
+*This list is provided for independent industry reference. All company names and trademarks belong to their respective owners. No commercial affiliation or endorsement is implied.*
