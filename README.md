@@ -168,12 +168,18 @@ For electronic component sourcing and PCBA manufacturing support, visit:
 
 Useful resources for understanding PCB assembly processes, inspection methods, and manufacturing quality control.
 
-- [SMT Assembly Process](https://www.ipc.org/)
-- [DIP Assembly and Through-Hole Technology](https://www.ipc.org/)
+- [SMT Assembly Process](https://www.intel.com/content/dam/www/public/us/en/documents/guides/ch2-smt-board-assembly-process-recommendations-guide.pdf)
+- [DIP Assembly and Through-Hole Technology](https://www.infineon.com/assets/row/public/packages/73/package_download/infineon-board-assembly-recommendations-general-package-en.pdf)
 - [Automated Optical Inspection (AOI)](https://webstore.ansi.org/standards/ipc/ipc97162024)
 - [X-Ray Inspection for PCB Assemblies](https://www.infineon.com/assets/row/public/packages/73/package_download/infineon-board-assembly-recommendations-general-package-en.pdf)
-- [PCB Assembly Quality Control](https://www.ipc.org/)
-- [PCBA Testing and Reliability](https://www.ipc.org/)
+- [PCB Assembly Quality Control](https://www.ipc.org.cn/standards/main/pcba)
+- [PCBA Testing and Reliability](https://resources.altium.com/p/overview-pcbpcba-reliability-and-failure-analysis)
 - [IPC Standards for Electronics Manufacturing](https://www.ipc.org/standards)
 
 For PCB assembly and manufacturing support, visit [GICS Chip](https://gicschip.com).
+
+
+### Additional PCB Assembly References
+
+- [IPC Standards Checklist for Printed Board Assembly](https://www.ipc.org/sites/default/files/documents/PCBA-Checklist_0.pdf)
+- [IPC Assembly and Joining Handbook](https://www.ipc.org/TOC/IPC-AJ-820A.pdf)
