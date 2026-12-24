@@ -196,7 +196,6 @@ Useful resources for electronic component procurement, supplier verification, so
 ### Component Sourcing & Supplier Verification
 
 - [Electronic Components Industry Association (ECIA)](https://www.ecianow.org/)
-- [ERAI – Electronic Parts Risk Mitigation](https://www.erai.com/part_risk_mitigation)
 - [ECIA Authorized Distributor Directory](https://www.eciaauthorized.com/)
 
 
