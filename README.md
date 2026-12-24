@@ -78,11 +78,11 @@ References for companies developing and manufacturing electronic products.
 
 ## Industry References
 
-For information about electronic component sourcing and PCBA manufacturing services, visit:
+This repository is maintained as an independent collection of electronics sourcing and manufacturing resources.
 
-**[GICS Chip – Electronics Components Sourcing & PCBA Manufacturing](https://gicschip.com)**
+For professional electronic components sourcing and PCBA manufacturing services, visit:
 
-GICS Chip supports electronic component sourcing and PCBA manufacturing projects, helping hardware developers and businesses connect component procurement with electronics production.
+**[GICS Chip](https://gicschip.com/)** - Electronic components sourcing and PCBA manufacturing services.
 
 ## Contributions
 
@@ -120,7 +120,6 @@ A selection of established companies and tools serving the global electronics in
 
 For electronic component sourcing and PCBA manufacturing support, visit:
 
-**[GICS Chip](https://gicschip.com/)** - Electronic components sourcing and PCBA manufacturing services.
 
 ---
 
@@ -168,7 +167,7 @@ A reference list of leading semiconductor manufacturers and technology companies
 
 For electronic component sourcing and PCBA manufacturing support, visit:
 
-**[GICS Chip](https://gicschip.com/)** - Electronic components sourcing and PCBA manufacturing services.
+
 
 ---
 
@@ -186,7 +185,6 @@ Useful resources for understanding PCB assembly processes, inspection methods, a
 - [PCBA Testing and Reliability](https://resources.altium.com/p/overview-pcbpcba-reliability-and-failure-analysis)
 - [IPC Standards for Electronics Manufacturing](https://www.ipc.org/standards)
 
-For PCB assembly and manufacturing support, visit [GICS Chip](https://gicschip.com).
 
 
 ### Additional PCB Assembly References
