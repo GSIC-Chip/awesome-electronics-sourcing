@@ -34,6 +34,12 @@ Resources for sourcing electronic components and managing supply chain requireme
 - Obsolete and hard-to-find components
 - Electronic component cross-referencing
 
+### Component Search & Sourcing Platforms
+
+- [TrustedParts](https://www.trustedparts.com/en) - Search electronic components and compare pricing and availability from verified authorized distributors.
+- [Octopart](https://octopart.com/) - Search electronic components, compare distributor inventory, pricing, datasheets, and lifecycle information.
+- [Findchips](https://www.findchips.com/) - Search electronic components and compare pricing and inventory from distributors and manufacturers.
+
 ## PCB Design & Engineering
 
 Technical resources for electronic hardware development.
@@ -83,19 +89,6 @@ This repository is maintained as an independent collection of electronics sourci
 For professional electronic components sourcing and PCBA manufacturing services, visit:
 
 **[GICS Chip](https://gicschip.com/)** - Electronic components sourcing and PCBA manufacturing services.
-
-## Contributions
-
-Contributions are welcome.
-
-If you know useful tools, technical documentation, manufacturers, or educational resources related to electronics sourcing and manufacturing, feel free to submit a pull request.
-
-Please keep submissions relevant, useful, and properly referenced.
-
----
-
-Maintained as an electronics industry resource collection.
-
 
 
 ## Recommended Electronics Industry Resources
@@ -180,7 +173,8 @@ Useful resources for understanding PCB assembly processes, inspection methods, a
 - [SMT Assembly Process](https://www.intel.com/content/dam/www/public/us/en/documents/guides/ch2-smt-board-assembly-process-recommendations-guide.pdf)
 - [DIP Assembly and Through-Hole Technology](https://www.infineon.com/assets/row/public/packages/73/package_download/infineon-board-assembly-recommendations-general-package-en.pdf)
 - [Automated Optical Inspection (AOI)](https://webstore.ansi.org/standards/ipc/ipc97162024)
-- [X-Ray Inspection for PCB Assemblies](https://www.infineon.com/assets/row/public/packages/73/package_download/infineon-board-assembly-recommendations-general-package-en.pdf)
+- [Automated X-Ray Inspection (AXI) for PCB Assemblies](https://www.omron.com/global/en/technology/omrontechnics/vol55/009.html) - Technical overview of CT-based X-ray inspection for hidden solder joints and PCB assemblies.
+- [Nordson – X-Ray Inspection Applications](https://www.nordson.com/en/divisions/test-and-inspection/our-technologies---automatic-x-ray-inspection/axi-applications) - X-ray inspection applications for BGA, QFN, solder voids, and other hidden solder joint defects.
 - [PCB Assembly Quality Control](https://www.ipc.org.cn/standards/main/pcba)
 - [PCBA Testing and Reliability](https://resources.altium.com/p/overview-pcbpcba-reliability-and-failure-analysis)
 - [IPC Standards for Electronics Manufacturing](https://www.ipc.org/standards)
@@ -228,3 +222,17 @@ Resources for managing bills of materials, checking component lifecycle status, 
 - [NXP – Product Lifecycle Status](https://www.nxp.com/support/sample-and-buy/product-lifecycle:PRDLIFCYC)
 - [NXP – Product Longevity Program](https://www.nxp.com/products/nxp-product-information/nxp-product-programs/product-longevity:PRDCT_LONGEVITY_HM)
 - [Renesas – Product Longevity Program](https://www.renesas.com/en/support/product-longevity-program-plp)
+
+
+
+## Contributions
+
+Contributions are welcome.
+
+If you know useful tools, technical documentation, manufacturers, or educational resources related to electronics sourcing and manufacturing, feel free to submit a pull request.
+
+Please keep submissions relevant, useful, and properly referenced.
+
+---
+
+Maintained as an electronics industry resource collection.
