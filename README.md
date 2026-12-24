@@ -1,5 +1,9 @@
 # Awesome Electronics Sourcing & PCBA Manufacturing Resources
 
+[![GitHub stars](https://img.shields.io/github/stars/GSIC-Chip/awesome-electronics-sourcing?style=flat-square&logo=github)](https://github.com/GSIC-Chip/awesome-electronics-sourcing/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/GSIC-Chip/awesome-electronics-sourcing?style=flat-square&logo=github)](https://github.com/GSIC-Chip/awesome-electronics-sourcing/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/GSIC-Chip/awesome-electronics-sourcing?style=flat-square)](https://github.com/GSIC-Chip/awesome-electronics-sourcing/commits/main)
+
 A curated collection of resources, tools, and technical references for electronic components sourcing, PCB assembly (PCBA), and electronics manufacturing.
 
 This repository is intended for hardware engineers, electronics startups, procurement professionals, and product developers seeking practical resources across the electronics manufacturing supply chain.
