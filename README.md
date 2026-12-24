@@ -183,3 +183,22 @@ For PCB assembly and manufacturing support, visit [GICS Chip](https://gicschip.c
 
 - [IPC Standards Checklist for Printed Board Assembly](https://www.ipc.org/sites/default/files/documents/PCBA-Checklist_0.pdf)
 - [IPC Assembly and Joining Handbook](https://www.ipc.org/TOC/IPC-AJ-820A.pdf)
+
+
+## Electronic Components Sourcing & Supply Chain Resources
+
+Useful resources for electronic component procurement, supplier verification, sourcing risk management, and supply chain reliability.
+
+### Component Sourcing & Supplier Verification
+
+- [Electronic Components Industry Association (ECIA)](https://www.ecianow.org/)
+- [ERAI – Electronic Parts Risk Mitigation](https://www.erai.com/part_risk_mitigation)
+- [ECIA Authorized Distributor Directory](https://www.eciaauthorized.com/)
+
+
+
+### Component Shortage & Counterfeit Prevention
+
+- [ERAI – Electronic Parts Risk Mitigation](https://www.erai.com/part_risk_mitigation)
+- [ERAI – 2025 Annual Report](https://www.erai.com/erai_blog/3192/_2025_annual_report)
+- [U.S. Department of Homeland Security – Counterfeit Semiconductor Components](https://www.dhs.gov/sites/default/files/2023-09/23_0915_oia_CCM_White_Paper_508_final.pdf)
